@@ -1,0 +1,228 @@
+{
+ "formes": [
+  [
+   "macrodetails/caucasian-male-old",
+   1
+  ],
+  [
+   "macrodetails/universal-male-old-averagemuscle-maxweight",
+   0.6
+  ],
+  [
+   "macrodetails/universal-male-old-averagemuscle-averageweight",
+   0.4
+  ],
+  [
+   "head/head-round",
+   0.45
+  ],
+  [
+   "head/head-fat-incr",
+   0.15
+  ],
+  [
+   "cheek/l-cheek-volume-incr",
+   0.75
+  ],
+  [
+   "cheek/l-cheek-bones-incr",
+   0.45
+  ],
+  [
+   "cheek/l-cheek-trans-up",
+   0.4
+  ],
+  [
+   "eyes/l-eye-scale-incr",
+   0.35
+  ],
+  [
+   "eyes/l-eye-bag-decr",
+   0.5
+  ],
+  [
+   "eyes/l-eye-height2-incr",
+   0.45
+  ],
+  [
+   "eyes/l-eye-corner2-up",
+   0.2
+  ],
+  [
+   "cheek/r-cheek-volume-incr",
+   0.75
+  ],
+  [
+   "cheek/r-cheek-bones-incr",
+   0.45
+  ],
+  [
+   "cheek/r-cheek-trans-up",
+   0.4
+  ],
+  [
+   "eyes/r-eye-scale-incr",
+   0.35
+  ],
+  [
+   "eyes/r-eye-bag-decr",
+   0.5
+  ],
+  [
+   "eyes/r-eye-height2-incr",
+   0.45
+  ],
+  [
+   "eyes/r-eye-corner2-up",
+   0.2
+  ],
+  [
+   "expression/units/caucasian/eye-left-opened-up",
+   0.3
+  ],
+  [
+   "expression/units/caucasian/eye-right-opened-up",
+   0.3
+  ],
+  [
+   "expression/units/caucasian/mouth-corner-puller",
+   1
+  ],
+  [
+   "expression/units/caucasian/eyebrows-left-up",
+   0.35
+  ],
+  [
+   "expression/units/caucasian/eyebrows-right-up",
+   0.35
+  ],
+  [
+   "mouth/mouth-angles-up",
+   1
+  ],
+  [
+   "mouth/mouth-lowerlip-volume-incr",
+   0.35
+  ],
+  [
+   "nose/nose-volume-incr",
+   0.3
+  ],
+  [
+   "nose/nose-point-width-incr",
+   0.25
+  ],
+  [
+   "nose/nose-hump-decr",
+   0.4
+  ],
+  [
+   "nose/nose-scale-vert-decr",
+   0.25
+  ],
+  [
+   "chin/chin-prominent-decr",
+   0.1
+  ],
+  [
+   "stomach/stomach-pregnant-incr",
+   0.75
+  ],
+  [
+   "torso/torso-scale-depth-incr",
+   0.5
+  ],
+  [
+   "eyebrows/eyebrows-trans-up",
+   0.35
+  ],
+  [
+   "expression/units/caucasian/mouth-elevation",
+   0.25
+  ],
+  [
+   "expression/units/caucasian/eyebrows-left-inner-up",
+   0.45
+  ],
+  [
+   "expression/units/caucasian/eyebrows-right-inner-up",
+   0.45
+  ],
+  [
+   "expression/units/caucasian/eye-left-slit",
+   0.22
+  ],
+  [
+   "expression/units/caucasian/eye-right-slit",
+   0.22
+  ],
+  [
+   "mouth/mouth-scale-horiz-incr",
+   0.35
+  ],
+  [
+   "mouth/mouth-dimples-out",
+   0.4
+  ],
+  [
+   "mouth/mouth-laugh-lines-out",
+   0.3
+  ],
+  [
+   "eyes/l-eye-bag-incr",
+   0.2
+  ],
+  [
+   "eyes/r-eye-bag-incr",
+   0.2
+  ]
+ ],
+ "peau": "systeme/skins/old_caucasian_male/old_caucasian_male.mhmat",
+ "pieces": [
+  {
+   "nom": "yeux",
+   "dossier": "systeme/eyes/high-poly",
+   "materiau": "systeme/eyes/materials/lightblue.mhmat"
+  },
+  {
+   "nom": "sourcils",
+   "dossier": "systeme/eyebrows/eyebrow001",
+   "style": {
+    "teinte": "#e9e6e0",
+    "alpha": 0.3
+   }
+  },
+  {
+   "nom": "cils",
+   "dossier": "systeme/eyelashes/eyelashes01",
+   "style": {
+    "teinte": "#6b5f55",
+    "alpha": 0.3
+   }
+  },
+  {
+   "nom": "bonnet",
+   "dossier": "hats/clothes/joepal_xmas_cap",
+   "style": {}
+  },
+  {
+   "nom": "habit",
+   "dossier": "suits/clothes/toigo_male_suit_3",
+   "style": {
+    "teinte": "#b3121f",
+    "force": 2.2,
+    "velours": true
+   }
+  },
+  {
+   "nom": "chaussures",
+   "dossier": "systeme/clothes/shoes04",
+   "style": {
+    "teinte": "#231813",
+    "force": 1.2
+   }
+  }
+ ],
+ "coude": 0.06,
+ "ecartBras": 0.3
+}

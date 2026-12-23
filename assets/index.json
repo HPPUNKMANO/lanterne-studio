@@ -1,0 +1,897 @@
+{
+  "version": 1,
+  "textures": [
+    {
+      "id": "papier-decoupe",
+      "nom": "Papier à fibres",
+      "motsCles": [
+        "papier",
+        "fibres",
+        "carton",
+        "2D",
+        "illustration"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "teinte": "#efeae0",
+        "fibres": 1,
+        "relief": 0.35,
+        "graine": 37
+      },
+      "reglagesUtilises": {
+        "teinte": "#efeae0",
+        "fibres": 1,
+        "relief": 0.35,
+        "graine": 37
+      },
+      "empreinte": "185c83228344202f",
+      "generateur": "textures/papier-decoupe/generateur.js",
+      "apercu": "textures/papier-decoupe/apercu.png"
+    },
+    {
+      "id": "nuages-voiles",
+      "nom": "Nuages en voiles (découpe)",
+      "motsCles": [
+        "nuage",
+        "ciel",
+        "brume",
+        "alpha",
+        "atmosphère"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "couverture": 0.5,
+        "relief": 0.4,
+        "graine": 43
+      },
+      "reglagesUtilises": {
+        "couverture": 0.5,
+        "relief": 0.4,
+        "graine": 43
+      },
+      "empreinte": "af7e1fd056604dcf",
+      "generateur": "textures/nuages-voiles/generateur.js",
+      "apercu": "textures/nuages-voiles/apercu.png"
+    },
+    {
+      "id": "ecume-dentelle",
+      "nom": "Dentelle d’écume (découpe)",
+      "motsCles": [
+        "écume",
+        "mousse",
+        "mer",
+        "bulles",
+        "alpha mask"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "densite": 0.5,
+        "relief": 0.5,
+        "graine": 47
+      },
+      "reglagesUtilises": {
+        "densite": 0.5,
+        "relief": 0.5,
+        "graine": 47
+      },
+      "empreinte": "0ccdcce47637e58a",
+      "generateur": "textures/ecume-dentelle/generateur.js",
+      "apercu": "textures/ecume-dentelle/apercu.png"
+    },
+    {
+      "id": "peinture-ecaillee",
+      "nom": "Peinture marine écaillée",
+      "motsCles": [
+        "peinture",
+        "écaille",
+        "mur",
+        "usure",
+        "peeling paint",
+        "PBR"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "teinte": "#b8382c",
+        "mur": "#8d8371",
+        "usure": 0.42,
+        "craquelure": 1,
+        "relief": 1,
+        "graine": 3
+      },
+      "reglagesUtilises": {
+        "teinte": "#b2392c",
+        "mur": "#8d8371",
+        "usure": 0.36,
+        "craquelure": 1,
+        "relief": 1,
+        "graine": 3
+      },
+      "empreinte": "7ee99574fdf5f201",
+      "generateur": "textures/peinture-ecaillee/generateur.js",
+      "apercu": "textures/peinture-ecaillee/apercu.png"
+    },
+    {
+      "id": "metal-corrode",
+      "nom": "Métal corrodé vert-de-gris",
+      "motsCles": [
+        "métal",
+        "rouille",
+        "cuivre",
+        "corrosion",
+        "PBR"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "metal": "#6d5a41",
+        "patine": "#5d7d70",
+        "rouille": "#6b3d22",
+        "usure": 0.5,
+        "relief": 0.8,
+        "graine": 5
+      },
+      "reglagesUtilises": {
+        "metal": "#6d5a41",
+        "patine": "#5d7d70",
+        "rouille": "#6b3d22",
+        "usure": 0.5,
+        "relief": 0.8,
+        "graine": 5
+      },
+      "empreinte": "c918d9ccfa07da15",
+      "generateur": "textures/metal-corrode/generateur.js",
+      "apercu": "textures/metal-corrode/apercu.png"
+    },
+    {
+      "id": "lambris-delave",
+      "nom": "Lambris délavé",
+      "motsCles": [
+        "bois",
+        "planches",
+        "intérieur",
+        "interior mapping",
+        "PBR"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "bois": "#7b6a4e",
+        "peinture": "#5f8f8c",
+        "planches": 8,
+        "relief": 0.9,
+        "graine": 41
+      },
+      "reglagesUtilises": {
+        "bois": "#7b6a4e",
+        "peinture": "#5f8f8c",
+        "planches": 8,
+        "relief": 0.9,
+        "graine": 41
+      },
+      "empreinte": "098cf8059b350cec",
+      "generateur": "textures/lambris-delave/generateur.js",
+      "apercu": "textures/lambris-delave/apercu.png"
+    },
+    {
+      "id": "coulures-rouille",
+      "nom": "Coulures de rouille (décalque)",
+      "motsCles": [
+        "rouille",
+        "coulure",
+        "décalque",
+        "alpha",
+        "decal"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "teinte": "#6a2a0c",
+        "longueur": 0.75,
+        "relief": 0.3,
+        "graine": 29
+      },
+      "reglagesUtilises": {
+        "teinte": "#6a2a0c",
+        "longueur": 0.75,
+        "relief": 0.3,
+        "graine": 29
+      },
+      "empreinte": "ecfe1542fe75ebb4",
+      "generateur": "textures/coulures-rouille/generateur.js",
+      "apercu": "textures/coulures-rouille/apercu.png"
+    },
+    {
+      "id": "roche-marine",
+      "nom": "Roche marine fracturée",
+      "motsCles": [
+        "roche",
+        "pierre",
+        "falaise",
+        "displacement",
+        "PBR"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "teinte": "#4f5557",
+        "veine": "#8b8676",
+        "relief": 1.2,
+        "graine": 13
+      },
+      "reglagesUtilises": {
+        "teinte": "#4f5557",
+        "veine": "#8b8676",
+        "relief": 1.2,
+        "graine": 13
+      },
+      "empreinte": "eeb31840d6100dc7",
+      "generateur": "textures/roche-marine/generateur.js",
+      "apercu": "textures/roche-marine/apercu.png"
+    },
+    {
+      "id": "caustiques-mer",
+      "nom": "Caustiques de mer",
+      "motsCles": [
+        "caustiques",
+        "eau",
+        "lumière",
+        "reflets",
+        "caustics"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "finesse": 0.5,
+        "relief": 0.2,
+        "graine": 23
+      },
+      "reglagesUtilises": {
+        "finesse": 0.5,
+        "relief": 0.2,
+        "graine": 23
+      },
+      "empreinte": "f4d00dce1be7bae6",
+      "generateur": "textures/caustiques-mer/generateur.js",
+      "apercu": "textures/caustiques-mer/apercu.png"
+    },
+    {
+      "id": "sable-ondule",
+      "nom": "Sable ondulé du fond",
+      "motsCles": [
+        "sable",
+        "rides",
+        "fond marin",
+        "splatting",
+        "displacement"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "clair": "#b9a888",
+        "sombre": "#6f6350",
+        "rides": 9,
+        "relief": 1.3,
+        "graine": 8
+      },
+      "reglagesUtilises": {
+        "clair": "#b9a888",
+        "sombre": "#6f6350",
+        "rides": 9,
+        "relief": 1.3,
+        "graine": 8
+      },
+      "empreinte": "48ce951ac0939b13",
+      "generateur": "textures/sable-ondule/generateur.js",
+      "apercu": "textures/sable-ondule/apercu.png"
+    },
+    {
+      "id": "tapis-algal",
+      "nom": "Tapis d’algues et corail encroûtant",
+      "motsCles": [
+        "algue",
+        "mousse",
+        "corail",
+        "vert",
+        "splatting"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "algue": "#3d5a2c",
+        "corail": "#a4506a",
+        "relief": 1.2,
+        "graine": 17
+      },
+      "reglagesUtilises": {
+        "algue": "#3d5a2c",
+        "corail": "#a4506a",
+        "relief": 1.2,
+        "graine": 17
+      },
+      "empreinte": "ef75daec2e6c1081",
+      "generateur": "textures/tapis-algal/generateur.js",
+      "apercu": "textures/tapis-algal/apercu.png"
+    },
+    {
+      "id": "laminaire",
+      "nom": "Lame de laminaire (découpe)",
+      "motsCles": [
+        "algue",
+        "laminaire",
+        "kelp",
+        "découpe",
+        "alpha mask"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "phare-englouti",
+      "parametres": {
+        "teinte": "#5d6420",
+        "relief": 0.5,
+        "graine": 31
+      },
+      "reglagesUtilises": {
+        "teinte": "#5d6420",
+        "relief": 0.5,
+        "graine": 31
+      },
+      "empreinte": "be9b76d021445468",
+      "generateur": "textures/laminaire/generateur.js",
+      "apercu": "textures/laminaire/apercu.png"
+    },
+    {
+      "id": "peau-hivernale",
+      "nom": "Peau rougie par le froid",
+      "motsCles": [
+        "peau",
+        "visage",
+        "pores",
+        "rides",
+        "personnage"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "teinte": "#e6ad94",
+        "rougeur": "#d07a66",
+        "relief": 0.35,
+        "graine": 74
+      },
+      "reglagesUtilises": {
+        "teinte": "#e6ad94",
+        "rougeur": "#d07a66",
+        "relief": 0.35,
+        "graine": 74
+      },
+      "empreinte": "97826d2a345a61e0",
+      "generateur": "textures/peau-hivernale/generateur.js",
+      "apercu": "textures/peau-hivernale/apercu.png"
+    },
+    {
+      "id": "barbe-argent",
+      "nom": "Barbe et cheveux d’argent",
+      "motsCles": [
+        "barbe",
+        "cheveux",
+        "mèches",
+        "fibres",
+        "argent"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "clair": "#f7f4f2",
+        "ombre": "#a9a4b2",
+        "relief": 0.9,
+        "graine": 73
+      },
+      "reglagesUtilises": {
+        "clair": "#f7f4f2",
+        "ombre": "#a9a4b2",
+        "relief": 0.9,
+        "graine": 73
+      },
+      "empreinte": "83866f1a488a9cc4",
+      "generateur": "textures/barbe-argent/generateur.js",
+      "apercu": "textures/barbe-argent/apercu.png"
+    },
+    {
+      "id": "cuir-tanne",
+      "nom": "Cuir tanné et craquelé",
+      "motsCles": [
+        "cuir",
+        "botte",
+        "gant",
+        "ceinture",
+        "usure"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "teinte": "#4a2a18",
+        "usure": "#9a6a3c",
+        "relief": 0.8,
+        "graine": 75
+      },
+      "reglagesUtilises": {
+        "teinte": "#4a2a18",
+        "usure": "#9a6a3c",
+        "relief": 0.8,
+        "graine": 75
+      },
+      "empreinte": "52023f6765c9071b",
+      "generateur": "textures/cuir-tanne/generateur.js",
+      "apercu": "textures/cuir-tanne/apercu.png"
+    },
+    {
+      "id": "fourrure-ivoire",
+      "nom": "Fourrure ivoire (mèches)",
+      "motsCles": [
+        "fourrure",
+        "poil",
+        "blanc",
+        "barbe",
+        "coquilles",
+        "alpha"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "clair": "#fffaf0",
+        "ombre": "#c9c2c6",
+        "meches": 26,
+        "relief": 0.6,
+        "graine": 72
+      },
+      "reglagesUtilises": {
+        "clair": "#fffaf0",
+        "ombre": "#c9c2c6",
+        "meches": 26,
+        "relief": 0.6,
+        "graine": 72
+      },
+      "empreinte": "e97b5009b3c1890f",
+      "generateur": "textures/fourrure-ivoire/generateur.js",
+      "apercu": "textures/fourrure-ivoire/apercu.png"
+    },
+    {
+      "id": "brocart-etoiles",
+      "nom": "Brocart à étoiles d’or",
+      "motsCles": [
+        "broderie",
+        "or",
+        "étoile",
+        "galon",
+        "tissu précieux"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "fond": "#6d0f1b",
+        "or": "#f0b040",
+        "motifs": 4,
+        "relief": 0.9,
+        "graine": 76
+      },
+      "reglagesUtilises": {
+        "fond": "#6d0f1b",
+        "or": "#f0b040",
+        "motifs": 4,
+        "relief": 0.9,
+        "graine": 76
+      },
+      "empreinte": "577e1a57d4450312",
+      "generateur": "textures/brocart-etoiles/generateur.js",
+      "apercu": "textures/brocart-etoiles/apercu.png"
+    },
+    {
+      "id": "drap-cramoisi",
+      "nom": "Drap de laine foulée",
+      "motsCles": [
+        "laine",
+        "tissu",
+        "manteau",
+        "feutre",
+        "velours"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "teinte": "#8f1420",
+        "sombre": "#4a0812",
+        "relief": 0.5,
+        "graine": 71
+      },
+      "reglagesUtilises": {
+        "teinte": "#8f1420",
+        "sombre": "#4a0812",
+        "relief": 0.5,
+        "graine": 71
+      },
+      "empreinte": "439f61f4fe38b6fe",
+      "generateur": "textures/drap-cramoisi/generateur.js",
+      "apercu": "textures/drap-cramoisi/apercu.png"
+    },
+    {
+      "id": "glace-noire",
+      "nom": "Glace noire veinée de violet",
+      "motsCles": [
+        "glace",
+        "noir",
+        "fissures",
+        "émission",
+        "magie"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "profond": "#070612",
+        "reflet": "#2a2350",
+        "veine": "#8a3cff",
+        "eclat": 1,
+        "relief": 0.9,
+        "graine": 77
+      },
+      "reglagesUtilises": {
+        "profond": "#070612",
+        "reflet": "#2a2350",
+        "veine": "#8a3cff",
+        "eclat": 1,
+        "relief": 0.9,
+        "graine": 77
+      },
+      "empreinte": "ac6ee733f1149126",
+      "generateur": "textures/glace-noire/generateur.js",
+      "apercu": "textures/glace-noire/apercu.png"
+    },
+    {
+      "id": "cristal-amethyste",
+      "nom": "Cristal d’améthyste",
+      "motsCles": [
+        "cristal",
+        "améthyste",
+        "facettes",
+        "bois de cerf",
+        "émission"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "coeur": "#b06cff",
+        "bord": "#25104e",
+        "lueur": 0.55,
+        "relief": 0.7,
+        "graine": 78
+      },
+      "reglagesUtilises": {
+        "coeur": "#b06cff",
+        "bord": "#25104e",
+        "lueur": 0.55,
+        "relief": 0.7,
+        "graine": 78
+      },
+      "empreinte": "c363e4460afefcbe",
+      "generateur": "textures/cristal-amethyste/generateur.js",
+      "apercu": "textures/cristal-amethyste/apercu.png"
+    },
+    {
+      "id": "voile-ombre",
+      "nom": "Voile d’ombre effiloché",
+      "motsCles": [
+        "tissu",
+        "ombre",
+        "cape",
+        "effiloché",
+        "alpha",
+        "givre"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "teinte": "#171029",
+        "fil": "#6a4bb0",
+        "relief": 0.6,
+        "graine": 79
+      },
+      "reglagesUtilises": {
+        "teinte": "#171029",
+        "fil": "#6a4bb0",
+        "relief": 0.6,
+        "graine": 79
+      },
+      "empreinte": "d8b31c2f6c3a2881",
+      "generateur": "textures/voile-ombre/generateur.js",
+      "apercu": "textures/voile-ombre/apercu.png"
+    },
+    {
+      "id": "neige-poudreuse",
+      "nom": "Neige poudreuse à éclats",
+      "motsCles": [
+        "neige",
+        "poudre",
+        "sol",
+        "hiver",
+        "scintillement"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "clair": "#eef3ff",
+        "ombre": "#a9b9de",
+        "relief": 0.9,
+        "graine": 80
+      },
+      "reglagesUtilises": {
+        "clair": "#eef3ff",
+        "ombre": "#a9b9de",
+        "relief": 0.9,
+        "graine": 80
+      },
+      "empreinte": "3e24e800de481c1f",
+      "generateur": "textures/neige-poudreuse/generateur.js",
+      "apercu": "textures/neige-poudreuse/apercu.png"
+    },
+    {
+      "id": "rondins-chalet",
+      "nom": "Rondins de chalet",
+      "motsCles": [
+        "bois",
+        "chalet",
+        "rondins",
+        "montagne",
+        "mur"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "bois": "#5c3820",
+        "sombre": "#24140c",
+        "rangs": 6,
+        "relief": 1.1,
+        "graine": 81
+      },
+      "reglagesUtilises": {
+        "bois": "#5c3820",
+        "sombre": "#24140c",
+        "rangs": 6,
+        "relief": 1.1,
+        "graine": 81
+      },
+      "empreinte": "ffcd65c47f984895",
+      "generateur": "textures/rondins-chalet/generateur.js",
+      "apercu": "textures/rondins-chalet/apercu.png"
+    },
+    {
+      "id": "granit-enneige",
+      "nom": "Granit enneigé",
+      "motsCles": [
+        "roche",
+        "montagne",
+        "granit",
+        "pavé",
+        "neige"
+      ],
+      "ajoutee": "2026-12-22",
+      "premiereVideo": "noel-contre-givrax",
+      "parametres": {
+        "roche": "#4a4f60",
+        "relief": 1,
+        "graine": 82
+      },
+      "reglagesUtilises": {
+        "roche": "#4a4f60",
+        "relief": 1,
+        "graine": 82
+      },
+      "empreinte": "7b6a8d884d1beaf9",
+      "generateur": "textures/granit-enneige/generateur.js",
+      "apercu": "textures/granit-enneige/apercu.png"
+    },
+    {
+      "id": "mousse-coussin",
+      "nom": "Mousse en coussins",
+      "motsCles": [
+        "mousse",
+        "forêt",
+        "sol",
+        "vert",
+        "rocher"
+      ],
+      "ajoutee": "2026-12-23",
+      "premiereVideo": "essai-techniques",
+      "parametres": {
+        "clair": "#7d9a35",
+        "sombre": "#1d2d0d",
+        "relief": 1.3,
+        "graine": 106
+      },
+      "reglagesUtilises": {
+        "clair": "#7d9a35",
+        "sombre": "#1d2d0d",
+        "relief": 1.3,
+        "graine": 106
+      },
+      "empreinte": "a822f4df7770f141",
+      "generateur": "textures/mousse-coussin/generateur.js",
+      "apercu": "textures/mousse-coussin/apercu.png"
+    },
+    {
+      "id": "papier-holo",
+      "nom": "Papier holographique à facettes",
+      "motsCles": [
+        "papier cadeau",
+        "holographique",
+        "foil",
+        "arc-en-ciel",
+        "métal"
+      ],
+      "ajoutee": "2026-12-23",
+      "premiereVideo": "essai-techniques",
+      "parametres": {
+        "argent": "#e8ebf2",
+        "facettes": 14,
+        "relief": 0.35,
+        "graine": 104
+      },
+      "reglagesUtilises": {
+        "argent": "#e8ebf2",
+        "facettes": 14,
+        "relief": 0.35,
+        "graine": 104
+      },
+      "empreinte": "1e9293b2c6c88a4c",
+      "generateur": "textures/papier-holo/generateur.js",
+      "apercu": "textures/papier-holo/apercu.png"
+    },
+    {
+      "id": "paves-ronds",
+      "nom": "Pavés ronds usés",
+      "motsCles": [
+        "pavé",
+        "sol",
+        "rue",
+        "village",
+        "clear coat",
+        "verglas"
+      ],
+      "ajoutee": "2026-12-23",
+      "premiereVideo": "essai-techniques",
+      "parametres": {
+        "pierre": "#5d6270",
+        "joint": "#1b1c22",
+        "rangs": 9,
+        "relief": 1.5,
+        "graine": 103
+      },
+      "reglagesUtilises": {
+        "pierre": "#5d6270",
+        "joint": "#1b1c22",
+        "rangs": 9,
+        "relief": 1.5,
+        "graine": 103
+      },
+      "empreinte": "3d8c4233255ad5ea",
+      "generateur": "textures/paves-ronds/generateur.js",
+      "apercu": "textures/paves-ronds/apercu.png"
+    },
+    {
+      "id": "rameau-aiguilles",
+      "nom": "Rameau de sapin (découpe)",
+      "motsCles": [
+        "sapin",
+        "aiguilles",
+        "branche",
+        "alpha mask",
+        "découpe",
+        "forêt"
+      ],
+      "ajoutee": "2026-12-23",
+      "premiereVideo": "essai-techniques",
+      "parametres": {
+        "clair": "#5c9a58",
+        "sombre": "#173d28",
+        "bois": "#4a3020",
+        "relief": 0.8,
+        "graine": 105
+      },
+      "reglagesUtilises": {
+        "clair": "#5c9a58",
+        "sombre": "#173d28",
+        "bois": "#4a3020",
+        "relief": 0.8,
+        "graine": 105
+      },
+      "empreinte": "8bebe5e3ef98a606",
+      "generateur": "textures/rameau-aiguilles/generateur.js",
+      "apercu": "textures/rameau-aiguilles/apercu.png"
+    },
+    {
+      "id": "sucre-orge",
+      "nom": "Sucre d’orge rayé",
+      "motsCles": [
+        "bonbon",
+        "sucre",
+        "rayures",
+        "subsurface",
+        "noël"
+      ],
+      "ajoutee": "2026-12-23",
+      "premiereVideo": "essai-techniques",
+      "parametres": {
+        "rouge": "#c80f1e",
+        "blanc": "#fff3ea",
+        "tours": 3,
+        "relief": 0.3,
+        "graine": 102
+      },
+      "reglagesUtilises": {
+        "rouge": "#c80f1e",
+        "blanc": "#fff3ea",
+        "tours": 3,
+        "relief": 0.3,
+        "graine": 102
+      },
+      "empreinte": "cb7176fb5fb5897a",
+      "generateur": "textures/sucre-orge/generateur.js",
+      "apercu": "textures/sucre-orge/apercu.png"
+    },
+    {
+      "id": "tricot-torsade",
+      "nom": "Tricot à torsades",
+      "motsCles": [
+        "laine",
+        "tricot",
+        "torsade",
+        "cable knit",
+        "écharpe",
+        "pull"
+      ],
+      "ajoutee": "2026-12-23",
+      "premiereVideo": "essai-techniques",
+      "parametres": {
+        "laine": "#c8322f",
+        "creux": "#5e1214",
+        "relief": 1.6,
+        "graine": 101
+      },
+      "reglagesUtilises": {
+        "laine": "#c8322f",
+        "creux": "#5e1214",
+        "relief": 1.6,
+        "graine": 101
+      },
+      "empreinte": "2ab9b78abd3f4ce3",
+      "generateur": "textures/tricot-torsade/generateur.js",
+      "apercu": "textures/tricot-torsade/apercu.png"
+    },
+    {
+      "id": "velours-ras",
+      "nom": "Velours ras brossé",
+      "motsCles": [
+        "velours",
+        "tissu",
+        "cloth fuzz",
+        "costume",
+        "rideau"
+      ],
+      "ajoutee": "2026-12-23",
+      "premiereVideo": "essai-techniques",
+      "parametres": {
+        "couleur": "#8f1020",
+        "relief": 0.5,
+        "graine": 107
+      },
+      "reglagesUtilises": {
+        "couleur": "#8f1020",
+        "relief": 0.5,
+        "graine": 107
+      },
+      "empreinte": "295de4d00086f933",
+      "generateur": "textures/velours-ras/generateur.js",
+      "apercu": "textures/velours-ras/apercu.png"
+    }
+  ]
+}

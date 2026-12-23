@@ -1,0 +1,3 @@
+{ "name": "lanterne", "private": true, "type": "module", "version": "1.0.0",
+  "description": "Lanterne : atelier de vidéos 2D/3D rendues image par image",
+  "scripts": { "verifier": "node lanterne.mjs verifier" } }
